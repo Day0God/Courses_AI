@@ -1,0 +1,354 @@
+{
+  "maze": {
+    "zero": {
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "path_cost": 7,
+      "visited_nodes": 17,
+      "generated_nodes": 17,
+      "max_frontier_size": 3,
+      "elapsed_ms": 0.0875
+    },
+    "manhattan": {
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "path_cost": 7,
+      "visited_nodes": 14,
+      "generated_nodes": 16,
+      "max_frontier_size": 4,
+      "elapsed_ms": 0.0707
+    }
+  },
+  "weighted_terrain": {
+    "zero": {
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "path_cost": 7,
+      "visited_nodes": 15,
+      "generated_nodes": 23,
+      "max_frontier_size": 10,
+      "elapsed_ms": 0.1491
+    },
+    "terrain": {
+      "path": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "path_cost": 7,
+      "visited_nodes": 9,
+      "generated_nodes": 15,
+      "max_frontier_size": 8,
+      "elapsed_ms": 0.0928
+    }
+  },
+  "game_tree": {
+    "minimax": {
+      "value": 5,
+      "visited_nodes": 15,
+      "leaf_evaluations": 8,
+      "pruned_children": 0,
+      "elapsed_ms": 0.0215
+    },
+    "alpha_beta_left_to_right": {
+      "value": 5,
+      "visited_nodes": 14,
+      "leaf_evaluations": 7,
+      "pruned_children": 1,
+      "elapsed_ms": 0.0264
+    },
+    "alpha_beta_high_first": {
+      "value": 5,
+      "visited_nodes": 15,
+      "leaf_evaluations": 8,
+      "pruned_children": 0,
+      "elapsed_ms": 0.0181
+    },
+    "alpha_beta_low_first": {
+      "value": 5,
+      "visited_nodes": 13,
+      "leaf_evaluations": 6,
+      "pruned_children": 2,
+      "elapsed_ms": 0.0136
+    }
+  },
+  "treasure_game": {
+    "minimax_h2": {
+      "algorithm": "minimax",
+      "depth": 2,
+      "best_target": "T2",
+      "best_value": -1,
+      "root_values": {
+        "T1": -4,
+        "T2": -1,
+        "T3": -2,
+        "T4": -4
+      },
+      "principal_variation": [
+        "T2",
+        "T3"
+      ],
+      "visited_states": 17,
+      "generated_states": 16,
+      "pruned_children": 0,
+      "elapsed_ms": 0.3396
+    },
+    "alpha_beta_h2": {
+      "algorithm": "alpha-beta",
+      "depth": 2,
+      "best_target": "T2",
+      "best_value": -1,
+      "root_values": {
+        "T1": -4,
+        "T2": -1,
+        "T3": -2,
+        "T4": -4
+      },
+      "principal_variation": [
+        "T2",
+        "T3"
+      ],
+      "visited_states": 13,
+      "generated_states": 12,
+      "pruned_children": 4,
+      "elapsed_ms": 0.122
+    },
+    "minimax_h4": {
+      "algorithm": "minimax",
+      "depth": 4,
+      "best_target": "T3",
+      "best_value": 3,
+      "root_values": {
+        "T1": -5,
+        "T2": 1,
+        "T3": 3,
+        "T4": -7
+      },
+      "principal_variation": [
+        "T3",
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "visited_states": 65,
+      "generated_states": 64,
+      "pruned_children": 0,
+      "elapsed_ms": 10.5705
+    },
+    "alpha_beta_h4": {
+      "algorithm": "alpha-beta",
+      "depth": 4,
+      "best_target": "T3",
+      "best_value": 3,
+      "root_values": {
+        "T1": -5,
+        "T2": 1,
+        "T3": 3,
+        "T4": -7
+      },
+      "principal_variation": [
+        "T3",
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "visited_states": 47,
+      "generated_states": 46,
+      "pruned_children": 6,
+      "elapsed_ms": 7.2939
+    }
+  },
+  "distance_matrix": {
+    "labels": [
+      "A",
+      "B",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "values": [
+      [
+        0,
+        11,
+        9,
+        3,
+        7,
+        7
+      ],
+      [
+        11,
+        0,
+        7,
+        7,
+        3,
+        9
+      ],
+      [
+        9,
+        7,
+        0,
+        5,
+        5,
+        11
+      ],
+      [
+        3,
+        7,
+        5,
+        0,
+        5,
+        5
+      ],
+      [
+        7,
+        3,
+        5,
+        5,
+        0,
+        5
+      ],
+      [
+        7,
+        9,
+        11,
+        5,
+        5,
+        0
+      ]
+    ]
+  }
+}
